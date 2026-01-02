@@ -1,0 +1,377 @@
+<!doctype html>
+<html lang="en">
+
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Underground Monitoring</title>
+
+  <link rel="icon" type="image/png" href="images/favico.png" sizes="any">
+
+  <!-- Google Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Roboto:ital,wght@0,100..900;1,100..900&display=swap"
+    rel="stylesheet">
+
+  <!-- Preconnect to CDNs -->
+  <link rel="preconnect" href="https://cdn.jsdelivr.net" crossorigin />
+  <link rel="preconnect" href="https://cdnjs.cloudflare.com" crossorigin />
+
+  <!-- Preload important above-the-fold images -->
+  <link rel="preload" as="image" href="images/hero-sec-bg.jpg">
+  <link rel="preload" as="image" href="images/fea-logo.svg">
+
+  <!-- Vendor CSS -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/highcharts/12.4.0/css/highcharts.min.css" />
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet" />
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/animate.css/4.1.1/animate.min.css" />
+
+  <!-- Custom CSS -->
+  <link href="underground.css" rel="stylesheet" />
+</head>
+
+<body>
+
+  <div class="ug-hero-wrp">
+    <div class="container-fluid">
+      <header class="fea-head">
+      <div class="fea-logo">
+        <img src="images/fea-logo.svg" alt="FEA" loading="lazy" decoding="async" />
+      </div>
+      <div class="head-nav">
+        <button type="button" id="loginBtn" class="loginBtn"><label>Login</label></button>
+      </div>
+    </header>
+      <div class="ug-hero-content">
+        <h1 class="wow animate__animated animate__pulse">
+          Securing Water for Future - Fujairah
+        </h1>
+        <p>Water Resources & Hydrogeology Overview <span>Fujairah​</span></p>
+      </div>
+      <div class="heroSliderBlk">
+        <!-- BIG IMAGE -->
+        <div class="big-card ug-hero-item active wow animate__animated animate__zoomIn" id="bigCard">
+          <div class="ug-item-img">
+            <img id="bigImg" src="images/dams.png" alt="" loading="eager">
+          </div>
+          <div class="ug-item-content">
+            <h4 id="bigTitle">Location of Dams</h4>
+            <p id="bigText">Securing Water for the Future: Wells and Storage Systems in Fujairah​</p>
+          </div>
+        </div>
+
+        <!-- THUMBS -->
+        <div class="thumbs-wrap">
+          <div class="thumbs-track" id="track">
+            <div class="thumb ug-hero-item" data-img="images/dem.png" data-title="DEM" data-text="">
+              <div class="ug-item-img">
+                <img src="images/dem.png" alt="DEM" loading="lazy" />
+              </div>
+              <div class="ug-item-content">DEM</div>
+            </div>
+            <div class="thumb ug-hero-item" data-img="images/rain.png" data-title="Recharge % from rain" data-text="">
+              <div class="ug-item-img">
+                <img src="images/rain.png" alt="Rain" loading="lazy" />
+              </div>
+              <div class="ug-item-content">Recharge % from rain</div>
+            </div>
+            <div class="thumb ug-hero-item" data-img="images/ground-water-potential.png"
+              data-title="Groundwater Potential" data-text="">
+              <div class="ug-item-img">
+                <img src="images/ground-water-potential.png" alt="Ground Water Potential" loading="lazy" />
+              </div>
+              <div class="ug-item-content">Groundwater Potential</div>
+            </div>
+            <div class="thumb ug-hero-item" data-img="images/dams.png" data-title="Dams" data-text="">
+              <div class="ug-item-img">
+                <img src="images/dams.png" alt="DAMS" loading="lazy" />
+              </div>
+              <div class="ug-item-content">Dams</div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+    </div>
+  </div>
+  <main class="ug-wrp">
+    <img src="images/wave-img.svg" />
+    <section class="ug-sec ug-overview position-relative">
+      <div class="ocean">
+        <div class="bubble bubble--1"></div>
+        <div class="bubble bubble--2"></div>
+        <div class="bubble bubble--3"></div>
+        <div class="bubble bubble--4"></div>
+        <div class="bubble bubble--5"></div>
+        <div class="bubble bubble--6"></div>
+        <div class="bubble bubble--7"></div>
+        <div class="bubble bubble--8"></div>
+        <div class="bubble bubble--9"></div>
+        <div class="bubble bubble--10"></div>
+        <div class="bubble bubble--11"></div>
+        <div class="bubble bubble--12"></div>
+      </div>
+      <div class="container-fluid">
+        <div class="text-center py-4">
+          <h2 class="ug-sec-title wow animate__animated animate__fadeInDown">Water Resources <span>Overview</span></h2>
+        </div>
+        <p class="ug-sec-para wow animate__animated animate__fadeInDown px-5">
+          Fujairah's unique geographical position along the Arabian Peninsula creates distinct water supply challenges
+          and opportunities. The emirate's mountainous terrain and coastal location require a diversified approach
+          combining natural resources with advanced engineering solutions to ensure sustainable water security for its
+          growing population and economy.
+        </p>
+
+        <div class="wr-overviewBlk position-relative">
+
+          <div class="row align-items-center justify-content-center">
+            <div class="col-md-5">
+              <div class="wr-list-wrp wow animate__animated animate__fadeInLeft">
+                <div class="wr-list">
+                  <h6><img src="images/desh-ico.png" alt="desaline icon" /> Desalination Plants</h6>
+                  <p>Primary freshwater supply for the emirate through advanced water treatment technology</p>
+                </div>
+                <div class="wr-list">
+                  <h6><img src="images/ground-water-ico.png" alt="Ground water icon" /> Groundwater & Springs</h6>
+                  <p>Supplementary sources from wells and seasonal wadis throughout the region</p>
+                </div>
+                <div class="wr-list">
+                  <h6><img src="images/natural-ico.png" alt="Natural springs icon" />Natural Springs</h6>
+                  <p>Fujairah City also has a natural spring named Ain Madhab in Wadi Wurayah</p>
+                </div>
+              </div>
+            </div>
+            <div class="col-md-5">
+              <div class="imgBlk wow animate__animated animate__fadeInRight">
+                  <img src="images/overview-img.png" loading="lazy" alt="Overview" />
+                </div>
+            </div>
+
+          </div>
+        </div>
+      </div>
+
+    </section>
+    <section class="ug-sec ug-map">
+  <img class="bg-effect" src="images/page-effects-1.png" loading="lazy" alt="Decoration" />
+      <div class="ug-map-wrp">
+      <div class="text-center py-4">
+        <h2 class="ug-sec-title">Wells and Farms <span>Distribution Map</span></h2>
+      </div>
+      <div class="row justify-content-center">
+        <div class="col-md-10">
+            <div class="ug-map-iframe">
+              <div class="ug-map-loader" aria-hidden="false">
+                <div class="loader"></div>
+              </div>
+              <iframe data-src="https://greenhub.fea.gov.ae/UndergroundMap/" style="border:none;" loading="lazy"
+                title="Underground Monitoring"></iframe>
+            </div>
+          <!-- <img class="wow animate__animated animate__zoomIn" src="images/ug-map.png" alt="Map" /> -->
+        </div>
+      </div>
+</div>
+    </section>
+    <section class="ug-sec ug-statistics">
+      <div class="text-center py-4">
+        <h2 class="ug-sec-title">Wells Data & <span>Statistics</span></h2>
+      </div>
+      <div class="row mb-4">
+        <div class="col-md-9">
+          <div class="ug-card">
+            <h4>Total Wells by Location</h4>
+            <div id="ugWellsChart"></div>
+          </div>
+        </div>
+        <div class="col-md-3">
+          <div class="ug-card staticCard wow animate__animated animate__swing">
+            <h5>Well Statistics Overview</h5>
+            <div class="d-flex align-items-center justify-content-between py-3">
+              <label>Total Wells</label>
+              <output>282</output>
+            </div>
+            <hr />
+            <h6 class="py-3">Drilling</h6>
+            <div class="drilBlk">
+              <div class="d-flex align-items-center justify-content-between">
+                <label><img src="images/farms-ico.png" />Farms</label>
+                <output>230</output>
+              </div>
+              <div class="d-flex align-items-center justify-content-between">
+                <label><img src="images/facilities-ico.png" />Facilities</label>
+                <output>52</output>
+              </div>
+              <div class="d-flex align-items-center justify-content-between">
+                <label><img src="images/nurseries-ico.png" />Nurseries</label>
+                <output>0</output>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+      <div class="row">
+        <div class="col-md-4">
+          <div class="ug-card wow animate__animated animate__zoomIn">
+            <h4>Wells Distribution by Usage</h4>
+            <div id="ugPieChart"></div>
+          </div>
+        </div>
+        <div class="col-md-8">
+          <div class="ug-card">
+            <h4>Land Area per Well Location (sq. km)</h4>
+            <div id="ugBarChart"></div>
+          </div>
+        </div>
+      </div>
+    </section>
+    <section class="ug-sec ug-storage position-relative">
+      <svg class="storage-bg" preserveAspectRatio="xMidYMid slice" viewBox="10 10 80 80">
+        <defs>
+          <style>
+            @keyframes rotate {
+              0% {
+                transform: rotate(0deg);
+              }
+
+              100% {
+                transform: rotate(360deg);
+              }
+            }
+
+            .out-top {
+              animation: rotate 20s linear infinite;
+              transform-origin: 13px 25px;
+            }
+
+            .in-top {
+              animation: rotate 10s linear infinite;
+              transform-origin: 13px 25px;
+            }
+
+            .out-bottom {
+              animation: rotate 25s linear infinite;
+              transform-origin: 84px 93px;
+            }
+
+            .in-bottom {
+              animation: rotate 15s linear infinite;
+              transform-origin: 84px 93px;
+            }
+          </style>
+        </defs>
+        <path fill="#469aa9" class="out-top"
+          d="M37-5C25.1-14.7,5.7-19.1-9.2-10-28.5,1.8-32.7,31.1-19.8,49c15.5,21.5,52.6,22,67.2,2.3C59.4,35,53.7,8.5,37-5Z" />
+        <path fill="#56a9ac" class="in-top"
+          d="M20.6,4.1C11.6,1.5-1.9,2.5-8,11.2-16.3,23.1-8.2,45.6,7.4,50S42.1,38.9,41,24.5C40.2,14.1,29.4,6.6,20.6,4.1Z" />
+        <path fill="#469aa9" class="out-bottom"
+          d="M105.9,48.6c-12.4-8.2-29.3-4.8-39.4.8-23.4,12.8-37.7,51.9-19.1,74.1s63.9,15.3,76-5.6c7.6-13.3,1.8-31.1-2.3-43.8C117.6,63.3,114.7,54.3,105.9,48.6Z" />
+        <path fill="#368ca5" class="in-bottom"
+          d="M102,67.1c-9.6-6.1-22-3.1-29.5,2-15.4,10.7-19.6,37.5-7.6,47.8s35.9,3.9,44.5-12.5C115.5,92.6,113.9,74.6,102,67.1Z" />
+      </svg>
+      <div class="text-center py-4">
+        <h2 class="ug-sec-title">Storage Tanks & <span>Their Capacity</span></h2>
+      </div>
+      <div class="row">
+        <div class="col-lg-5">
+          <div class="ug-card wow animate__animated animate__flipInX">
+            <h4>Tank Distribution by Utility - Fujairah</h4>
+            <div id="ugBarChartUtility"></div>
+          </div>
+        </div>
+        <div class="col-md-6 col-lg-4">
+          <div class="ug-card wow animate__animated animate__flipInX">
+            <h4>Water Tanks Distribution</h4>
+            <div class="d-flex flex-column align-items-center">
+              <div id="ugBarChartDist" style="width: 15rem;margin:auto"></div>
+              <div class="td-progress-legend">
+                <div><span class="td-dot td-nonpotable"></span> Non-Potable</div>
+                <div><span class="td-dot td-potable"></span> Potable</div>
+              </div>
+
+            </div>
+
+          </div>
+        </div>
+        <div class="col-md-6 col-lg-3">
+          <div class="ug-card ug-totCap  wow animate__animated animate__flipInX">
+            <img src="images/total-tank-bg.png" alt="Total Tank" loading="lazy" />
+            <div class="totTankContent">
+              <div class="drop"></div>
+              <h5>Total Tank Capacity</h5>
+              <h4>0.84</h4>
+              <p>Million Liters</p>
+              <div class="waves"></div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+    <section class="ug-sec">
+      <div class="ug-totTankerBlk">
+  <img src="images/tank-sec-bg.png" loading="lazy" alt="Tank background" />
+        <div class="ug-totContentBlk">
+          <div class="d-flex align-items-center justify-content-between mb-4">
+            <h5>Total Tanks Available</h5>
+            <h4 id="tankCount">261</h4>
+          </div>
+          <div class="d-md-flex align-items-center justify-content-between">
+            <div class="portableTank">
+              <h5><img src="images/potable-ico.png" />Drinking</h5>
+              <h4>62</h4>
+            </div>
+            <div class="nonPortableTank">
+              <h5><img src="images/non-potable-ico.png" />Non Drinking</h5>
+              <h4>199</h4>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+  <footer class="ug-footer">
+    <div class="container-fluid">
+      <div class="row align-items-center justify-content-center h-100">
+        <div class="col-md-3">
+          <div class="logoBlk">
+            <img src="images/fea-logo.svg" alt="FEA" loading="lazy" />
+          </div>
+
+        </div>
+        <div class="col-md-7">
+          <div class="crBlk">
+            <p>© 2025 Fujairah Environment Authority. All rights reserved.</p>
+            <div class="quickLinks">
+              <a href="#">Privacy Policy</a>
+              <a href="#">Terms of Use</a>
+              <a href="#">Accessibility</a>
+            </div>
+          </div>
+        </div>
+        <div class="col-md-2">
+          <div class="socialBlk">
+            <a href="#" aria-label="Facebook"><img src="images/facebook-ico.svg" alt="Facebook" loading="lazy" /></a>
+            <a href="#" aria-label="LinkedIn"><img src="images/linkedin-ico.svg" alt="LinkedIn" loading="lazy" /></a>
+            <a href="#" aria-label="Instagram"><img src="images/insta-ico.svg" alt="Instagram" loading="lazy" /></a>
+            <a href="#" aria-label="Official Website"><img src="images/web-ico.svg" alt="Website" loading="lazy" /></a>
+          </div>
+
+        </div>
+      </div>
+    </div>
+
+
+  </footer>
+
+  <!-- Vendor Scripts -->
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js" defer></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/wow/1.1.2/wow.min.js" defer></script>
+  <script src="https://cdn.jsdelivr.net/npm/highcharts@12.4.0/highcharts.min.js" defer></script>
+  <script src="https://cdn.jsdelivr.net/npm/highcharts@12.4.0/highcharts-3d.js" defer></script>
+  <script src="https://cdn.jsdelivr.net/npm/highcharts@12.4.0/highcharts-more.js" defer></script>
+  <script src="https://cdn.jsdelivr.net/npm/highcharts@12.4.0/modules/solid-gauge.js" defer></script>
+  <!-- Custom JS -->
+  <script src="underground.js" defer></script>
+</body>
+
+</html>
